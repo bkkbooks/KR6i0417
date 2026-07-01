@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0417/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0417/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 分別業報略經
+  identifiers:
+    krp: KR6i0417
+    cbeta: T17n0723
+    cbeta_old_id: T17n0723
+    authorityid: CA0000701
+    json_key: T0723
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0723.xml
+    old_id: T17n0723
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0417_000-T.yaml, hash: 'sha256:28af28cd636709739860fdd9ef2a6d0bb33688225e2636ead4763c48861f148e'}
+  - {seq: 1, filename: KR6i0417_001-T.yaml, hash: 'sha256:ea371025bfb85c8be7f5000b1d886b040ac44ee6ffc8b9d2bed1731a4c328c24'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0417_000-T.markers.yaml, hash: 'sha256:42ec3c48e451d0c70362fba220767a60486bba45cf26c0218175ce0671006209'}
+  - {seq: 1, role: markers, filename: assets/KR6i0417_001-T.markers.yaml, hash: 'sha256:a372bd14a06b077c49fbad6e1ebc072622838e8cac15280ab7d443005aa186be'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0417_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3568
+  label: 分別業報略經
+  type: juan
+  level: 1
+hash: sha256:cac98e7e4c2c5a6744cced285771f16376c744583d246c7bf7bede63405af37c

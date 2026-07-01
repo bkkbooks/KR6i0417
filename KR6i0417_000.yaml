@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0417/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 分別業報略經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0723.xml
+    old_id: T17n0723
+hash: sha256:28af28cd636709739860fdd9ef2a6d0bb33688225e2636ead4763c48861f148e
