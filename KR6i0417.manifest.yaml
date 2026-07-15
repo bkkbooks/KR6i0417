@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0417/v1
 canonical_location: https://kanripo.org/bkk/KR6i0417/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 分別業報略經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0417_000.yaml, hash: 'sha256:28af28cd636709739860fdd9ef2a6d0bb33688225e2636ead4763c48861f148e'}
-  - {seq: 1, filename: KR6i0417_001.yaml, hash: 'sha256:ea371025bfb85c8be7f5000b1d886b040ac44ee6ffc8b9d2bed1731a4c328c24'}
+  - {seq: 1, filename: KR6i0417_001.yaml, hash: 'sha256:37993c3e6dc76d310e0b07fc34d5681391c153707b1f0246c3773f2575207016'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0417_000.markers.yaml, hash: 'sha256:af70602a53a3a52a11bac0a9f767297fed693de6c340991eabc6970fab8a56e6'}
-  - {seq: 1, role: markers, filename: assets/KR6i0417_001.markers.yaml, hash: 'sha256:7fa3d3a626b1f21b37604aada11c4d6fb626a7f9fc97488808967920da56c56a'}
+  - {seq: 1, role: markers, filename: assets/KR6i0417_001.markers.yaml, hash: 'sha256:4fa301156e206977a3d0482da34c971febf92f66ca9ca42d0be4f281959956c8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 分別業報略經
   type: juan
   level: 1
-hash: sha256:2f5d64c12b1dbfdf694164b9b28bc3da0e55e621184b4552459c4d9a49ca06e8
+hash: sha256:a1ef4495740cce21d568ec7f59f34f99afe18dbad427d3e32230d15e036e9568
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
